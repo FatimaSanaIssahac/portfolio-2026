@@ -1,0 +1,314 @@
+.space-background {
+  position: fixed;
+  inset: 0;
+
+  overflow: hidden;
+
+  z-index: -10;
+
+  background:
+    radial-gradient(
+      circle at 20% 15%,
+      rgba(96, 92, 180, 0.18),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 80% 70%,
+      rgba(120, 70, 160, 0.15),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 50% 50%,
+      rgba(80, 100, 200, 0.08),
+      transparent 45%
+    ),
+    #040812;
+}
+
+/* ---------- NEBULA ---------- */
+
+.nebula {
+  position: absolute;
+
+  border-radius: 50%;
+
+  filter: blur(180px);
+
+  opacity: 0.25;
+}
+
+.nebula1 {
+  width: 900px;
+  height: 900px;
+
+  background: #6d5dfc;
+
+  top: -300px;
+  left: -250px;
+
+  animation: drift1 45s ease-in-out infinite;
+}
+
+.nebula2 {
+  width: 700px;
+  height: 700px;
+
+  background: #9333ea;
+
+  right: -250px;
+  top: 20%;
+
+  animation: drift2 50s ease-in-out infinite;
+}
+
+.nebula3 {
+  width: 650px;
+  height: 650px;
+
+  background: #4f46e5;
+
+  bottom: -250px;
+  left: 20%;
+
+  animation: drift3 42s ease-in-out infinite;
+}
+
+.nebula4 {
+  width: 500px;
+  height: 500px;
+
+  background: #7c3aed;
+
+  top: 45%;
+  right: 30%;
+
+  animation: drift4 55s ease-in-out infinite;
+}
+
+/* ---------- STARS ---------- */
+
+.stars-layer {
+  position: absolute;
+  inset: 0;
+}
+
+.star {
+  position: absolute;
+
+  border-radius: 50%;
+
+  background: white;
+
+  animation: twinkle 5s ease-in-out infinite;
+}
+
+.star-1 {
+  width: 2px;
+  height: 2px;
+
+  opacity: 0.5;
+}
+
+.star-2 {
+  width: 3px;
+  height: 3px;
+
+  opacity: 0.75;
+
+  box-shadow:
+    0 0 6px rgba(255,255,255,0.8);
+}
+
+.star-3 {
+  width: 4px;
+  height: 4px;
+
+  opacity: 1;
+
+  box-shadow:
+    0 0 8px rgba(255,255,255,0.9),
+    0 0 15px rgba(255,255,255,0.4);
+}
+
+/* ---------- ANIMATION ---------- */
+
+@keyframes twinkle {
+
+  0% {
+    opacity: 0.3;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.3;
+  }
+}
+
+@keyframes drift1 {
+
+  0% {
+    transform: translate(0,0);
+  }
+
+  50% {
+    transform: translate(120px,70px);
+  }
+
+  100% {
+    transform: translate(0,0);
+  }
+}
+
+@keyframes drift2 {
+
+  0% {
+    transform: translate(0,0);
+  }
+
+  50% {
+    transform: translate(-120px,80px);
+  }
+
+  100% {
+    transform: translate(0,0);
+  }
+}
+
+@keyframes drift3 {
+
+  0% {
+    transform: translate(0,0);
+  }
+
+  50% {
+    transform: translate(80px,-80px);
+  }
+
+  100% {
+    transform: translate(0,0);
+  }
+}
+
+@keyframes drift4 {
+
+  0% {
+    transform: translate(0,0);
+  }
+
+  50% {
+    transform: translate(-70px,-100px);
+  }
+
+  100% {
+    transform: translate(0,0);
+  }
+}
+
+/* ================================= */
+/* METEORS */
+/* ================================= */
+
+.meteor {
+  position: absolute;
+
+  width: 140px;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    rgba(255,255,255,0),
+    rgba(255,255,255,0.9)
+  );
+
+  border-radius: 999px;
+
+  box-shadow:
+    0 0 8px rgba(255,255,255,0.6);
+
+  transform: rotate(-25deg);
+
+  opacity: 0;
+}
+
+.meteor1 {
+  top: 15%;
+  left: -200px;
+
+  animation: meteorMove1 14s linear infinite;
+}
+
+.meteor2 {
+  top: 55%;
+  left: -300px;
+
+  animation: meteorMove2 20s linear infinite;
+}
+
+@keyframes meteorMove1 {
+
+  0% {
+    transform:
+      translateX(0)
+      translateY(0)
+      rotate(-25deg);
+
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 1;
+  }
+
+  12% {
+    opacity: 1;
+  }
+
+  20% {
+    opacity: 0;
+  }
+
+  100% {
+    transform:
+      translateX(1600px)
+      translateY(400px)
+      rotate(-25deg);
+
+    opacity: 0;
+  }
+}
+
+@keyframes meteorMove2 {
+
+  0% {
+    transform:
+      translateX(0)
+      translateY(0)
+      rotate(-25deg);
+
+    opacity: 0;
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  15% {
+    opacity: 0;
+  }
+
+  100% {
+    transform:
+      translateX(1700px)
+      translateY(500px)
+      rotate(-25deg);
+
+    opacity: 0;
+  }
+}

@@ -1,0 +1,62 @@
+.about {
+  padding-top: 40px;
+}
+
+.about-card {
+  background: rgba(255,255,255,0.04);
+
+  backdrop-filter: blur(20px);
+
+  border: 1px solid rgba(255,255,255,0.08);
+
+  border-radius: 32px;
+
+  padding: 50px;
+
+  max-width: 1000px;
+
+  margin: 0 auto;
+}
+
+.section-label {
+  color: #a78bfa;
+
+  font-size: 1rem;
+
+  font-weight: 600;
+
+  letter-spacing: 2px;
+
+  margin-bottom: 18px;
+}
+
+.about-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+
+  line-height: 1.2;
+
+  margin-bottom: 24px;
+
+  max-width: 800px;
+}
+
+.about-text {
+  color: #b8c0d4;
+
+  line-height: 1.9;
+
+  font-size: 1.05rem;
+
+  max-width: 850px;
+}
+
+@media (max-width: 768px) {
+
+  .about-card {
+    padding: 30px;
+  }
+
+  .about-title {
+    font-size: 2rem;
+  }
+}
